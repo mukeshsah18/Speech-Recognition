@@ -1,0 +1,498 @@
+[
+    {
+        "sentiment": "POSITIVE",
+        "text": "With the exception of a smaller notch, the iPhone 13 doesn't seem very new at first glance, but when you start using this flagship, you start to appreciate a bunch of welcome upgrades.",
+        "start": 300,
+        "end": 8510,
+        "confidence": 0.97133845,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The new iPhone's display is brighter than before, the battery life is longer, and Apple has improved an already great camera system with better sensors and features like Cinematic Mode that make you feel like a pro even on a non-pro phone.",
+        "start": 9260,
+        "end": 21070,
+        "confidence": 0.9833724,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Still, there's some flaws here.",
+        "start": 21540,
+        "end": 22710,
+        "confidence": 0.60914916,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Here's the pros and cons in my iPhone 13 review.",
+        "start": 23380,
+        "end": 26080,
+        "confidence": 0.79201734,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "There's really two notable design changes for the iPhone 13.",
+        "start": 27510,
+        "end": 30000,
+        "confidence": 0.8534098,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "First, the rear cameras are now arranged diagonally instead of vertically, and the notch is now 20% smaller.",
+        "start": 30150,
+        "end": 35280,
+        "confidence": 0.78519493,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I appreciated the mini notch when using apps with a white background, such as Safari and Gmail.",
+        "start": 35880,
+        "end": 40480,
+        "confidence": 0.9168261,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "However, it still swoops down.",
+        "start": 40750,
+        "end": 42119,
+        "confidence": 0.73653877,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The button placement is slightly different on the iPhone 13 versus iPhone 12, such as the power button being lower.",
+        "start": 43010,
+        "end": 48320,
+        "confidence": 0.8294986,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "Otherwise, you get the same thing as before: Ceramic Shield display up front, durable glass back, and flat edges.",
+        "start": 48520,
+        "end": 54390,
+        "confidence": 0.74052095,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Unfortunately, the iPhone 13 doesn't offer Touch ID, an upgrade many of us would have appreciated since Face ID doesn't work well with masks.",
+        "start": 55020,
+        "end": 62230,
+        "confidence": 0.5637506,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "A sensor embedded in the power button like the iPad Mini 6 would have been just fine.",
+        "start": 62820,
+        "end": 66747,
+        "confidence": 0.84844375,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "The bad news is that the iPhone 13 doesn't offer the 120Hz refresh rate of the iPhone 13 Pro, which would have been nice for smoother scrolling and overall performance.",
+        "start": 67540,
+        "end": 75830,
+        "confidence": 0.4441812,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But you do get a brighter display than the iPhone 12.",
+        "start": 76460,
+        "end": 78950,
+        "confidence": 0.80725205,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Which helps most when you're outdoors.",
+        "start": 79520,
+        "end": 81310,
+        "confidence": 0.7977341,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "We measured 795 nits of brightness, compared to 569 for last year's iPhone and 702 for the Galaxy S21.",
+        "start": 81740,
+        "end": 89230,
+        "confidence": 0.5287031,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The overall display quality continues to be stellar with great colors, contrast, and viewing angles.",
+        "start": 89900,
+        "end": 95310,
+        "confidence": 0.9825136,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "When watching the trailer for The Matrix Resurrections, I could make out individual hairs on Neo's beard as he stared up into the sun, and I could almost feel the punch he delivered to the new Morpheus.",
+        "start": 95940,
+        "end": 106180,
+        "confidence": 0.7407411,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 13's cameras get a number of key upgrades.",
+        "start": 107250,
+        "end": 109620,
+        "confidence": 0.8507107,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This includes a main camera that lets in more light, an ultra-wide camera that captures more scene, and an improved night mode.",
+        "start": 110040,
+        "end": 116220,
+        "confidence": 0.7752588,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The overall image quality was top-notch in my testing, complete with compelling portrait shots, plenty of detail, and colorful ultra-wide landscapes.",
+        "start": 117010,
+        "end": 124820,
+        "confidence": 0.9638315,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "If you want more control, you'll appreciate the Photographic Styles feature.",
+        "start": 125740,
+        "end": 128980,
+        "confidence": 0.64914054,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "You can switch between multiple options in the camera app, including Standard, vibrant, rich contrast, warm, and cool.",
+        "start": 129230,
+        "end": 135770,
+        "confidence": 0.69429183,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I put the iPhone 13's cameras up against Samsung's best and the iPhone 12, and the new iPhone fared quite well.",
+        "start": 136522,
+        "end": 142090,
+        "confidence": 0.9451336,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "In this photo taken at a reservoir, you can see how superior the iPhone 13's camera is compared to the Galaxy S21 Ultra.",
+        "start": 142400,
+        "end": 148970,
+        "confidence": 0.9306129,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The water looks more translucent, and the iPhone 13 does a better job rendering the shadows around the wood.",
+        "start": 149400,
+        "end": 154330,
+        "confidence": 0.92582655,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 13 also delivered a better-looking shot of these Halloween decorations.",
+        "start": 155010,
+        "end": 158650,
+        "confidence": 0.94490993,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The sign looks more vibrant, as do the surrounding real-life pumpkins.",
+        "start": 159230,
+        "end": 162600,
+        "confidence": 0.9428287,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The S21 Ultra's pic is pretty sharp but looks kind of flat.",
+        "start": 162950,
+        "end": 166440,
+        "confidence": 0.76937854,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "In many shooting situations, the iPhone 13 was on a par with the iPhone 12, but I did notice a marked improvement in night mode.",
+        "start": 167030,
+        "end": 173520,
+        "confidence": 0.8862392,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 13 captures a brighter pink in the hydrangea flowers in the dark, and this candle shot looks crisper in very low light.",
+        "start": 173950,
+        "end": 180720,
+        "confidence": 0.914469,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "With this selfie, the iPhone 13 delivers colors that are a bit too saturated, while the S21 shot looks a bit hazy and washed out, so it's kind of a draw for me.",
+        "start": 181430,
+        "end": 190500,
+        "confidence": 0.47734222,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 13 is the rare smartphone that can make you feel like a pro as you shoot videos, and that's thanks to a new feature called Cinematic Mode.",
+        "start": 192010,
+        "end": 198500,
+        "confidence": 0.96160066,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The effect brings depth of field to your footage and automatically changes the focus to various subjects.",
+        "start": 198850,
+        "end": 203740,
+        "confidence": 0.71808285,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "It's almost like magic.",
+        "start": 204050,
+        "end": 205420,
+        "confidence": 0.5424559,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "When recording a couple of dogs, I was really impressed when the iPhone 13 placed the focus on the pup that was closest to me at first, You can also change the focus point manually by tapping the screen.",
+        "start": 206210,
+        "end": 215840,
+        "confidence": 0.9521047,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The bokeh effect on the background is also pretty convincing and immersive, as you can see in this footage of me walking along a trail.",
+        "start": 216350,
+        "end": 222880,
+        "confidence": 0.9633699,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "And in this clip of me trying to sneak a cookie, the iPhone 13 did a fairly good job deciding when to focus on me versus the plate.",
+        "start": 223470,
+        "end": 230400,
+        "confidence": 0.8514525,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Cinematic mode isn't perfect, as the iPhone 13 sometimes took a second to recognize faster moving subjects, and you can't do cinematic mode in 4K.",
+        "start": 231160,
+        "end": 239040,
+        "confidence": 0.6917127,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But overall, it's a cool feature.",
+        "start": 239470,
+        "end": 240780,
+        "confidence": 0.96458554,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The video quality from the iPhone 13 is the best I've seen from a phone, with improved noise reduction and better dynamic range.",
+        "start": 241850,
+        "end": 248100,
+        "confidence": 0.9810682,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "This Dolby Vision HDR footage of waves lapping up against the sand is almost mesmerizing, and this sweeping landscape of the Battle of the Monmouth site delivers a crystal clear blue sky and lots of details in the clouds and surrounding trees.",
+        "start": 248970,
+        "end": 262020,
+        "confidence": 0.9649356,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The A15 Bionic inside the iPhone 13 doesn't offer a dramatic performance gain over the iPhone 12, but it's still the fastest chip in any phone.",
+        "start": 263691,
+        "end": 270830,
+        "confidence": 0.86259437,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "In a game like Genshin Impact, the animations and effects felt console quality as I climbed mountains, swam through water, and tried to battle enemies.",
+        "start": 271360,
+        "end": 279070,
+        "confidence": 0.6233363,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I was equally impressed by the Seek app, which instantly identified plants when I pointed the camera around a nearby park.",
+        "start": 279580,
+        "end": 285670,
+        "confidence": 0.9573204,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone 13 blows away Android phones on benchmarks like Geekbench 5 and in graphics tests.",
+        "start": 286620,
+        "end": 292670,
+        "confidence": 0.87193125,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "On 3DMark Wildlife, the new iPhone hit 55.9 frames per second.",
+        "start": 293260,
+        "end": 297720,
+        "confidence": 0.68197894,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "That's a bit higher than the iPhone 12 at 51 FPS, but the Galaxy S21 Ultra mustered only 33.",
+        "start": 298410,
+        "end": 305320,
+        "confidence": 0.58028084,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "One of the best iPhone 13 upgrades is longer battery life, thanks to a bigger battery, more efficient display, and the A15 Bionic chip.",
+        "start": 306150,
+        "end": 312720,
+        "confidence": 0.98337805,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "On the Time's Guide battery test, which involves continuous 5G web surfing, the iPhone 13 endured for 10 hours and 33 minutes, That's more than 2 hours longer than the 8:25 time from the iPhone 12.",
+        "start": 313270,
+        "end": 324660,
+        "confidence": 0.48894846,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The best result we saw from the Galaxy S21 was 9:53.",
+        "start": 325330,
+        "end": 328940,
+        "confidence": 0.9298808,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEGATIVE",
+        "text": "Unfortunately, the iPhone 13 offers the same lame charging speeds as before.",
+        "start": 329570,
+        "end": 333420,
+        "confidence": 0.72768945,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The new iPhone got to 51% in 30 minutes with Apple's optional 20-watt charger.",
+        "start": 334020,
+        "end": 339580,
+        "confidence": 0.93635964,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "Other phones are much speedier.",
+        "start": 340240,
+        "end": 341620,
+        "confidence": 0.6014129,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The iPhone's 15-watt MagSafe charger is even slower but some may find it more convenient because you don't have to deal with Lightning.",
+        "start": 342570,
+        "end": 350140,
+        "confidence": 0.7017063,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "The iPhone 13 doesn't quite wow like the iPhone 13 Pro and Pro Max, which offer a 120Hz display, telephoto zoom, and macro photography.",
+        "start": 351050,
+        "end": 359740,
+        "confidence": 0.41976932,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But at 799, this is the best new iPhone for the money.",
+        "start": 360250,
+        "end": 363340,
+        "confidence": 0.96663773,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "The cameras are simply the best you'll find in this class, and I especially like the longer battery life.",
+        "start": 363890,
+        "end": 368930,
+        "confidence": 0.9798892,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "I wouldn't recommend that iPhone 12 owners upgrade to the new iPhone, But the iPhone 13 could be worth it if you own an iPhone 11 or older device.",
+        "start": 369452,
+        "end": 378480,
+        "confidence": 0.7330277,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "I'd like to see Apple offer faster charging next time around, and the lack of Touch ID is a bummer.",
+        "start": 378480,
+        "end": 383860,
+        "confidence": 0.4087263,
+        "speaker": null
+    },
+    {
+        "sentiment": "POSITIVE",
+        "text": "But overall, the iPhone 13 is a fantastic phone.",
+        "start": 384140,
+        "end": 387930,
+        "confidence": 0.98771286,
+        "speaker": null
+    },
+    {
+        "sentiment": "NEUTRAL",
+        "text": "For Tom's Guide, this is Mark Spoonauer.",
+        "start": 388140,
+        "end": 391000,
+        "confidence": 0.9110913,
+        "speaker": null
+    }
+]
